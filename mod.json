@@ -1,0 +1,15 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "yourname.main-level-replacer",
+	"name": "Main Level Replacer",
+	"version": "v1.0.0",
+	"developer": "YourName",
+	"description": "Replace any official main level with a custom level from a .gmd/.txt file or one of your created levels.",
+	"tags": ["utility", "interface"]
+}

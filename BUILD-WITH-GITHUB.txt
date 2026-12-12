@@ -1,0 +1,5 @@
+1. Create a new (private is fine) repo on github.com.
+2. Upload ALL files from this folder, including the hidden .github folder.
+3. Open the repo's Actions tab -> "Build Geode Mod" -> wait for it to finish.
+4. Download "Build Output" from the run, unzip it, and put the .geode in geode/mods.
+If the build fails, open the failed job, copy the red compiler errors, and send them to Claude.
